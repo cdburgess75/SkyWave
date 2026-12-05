@@ -1,0 +1,642 @@
+{
+ "ts": 1796492461453,
+ "nets": [
+  {
+   "name": "devtest3",
+   "freq": 3141.6,
+   "mode": "SSB",
+   "band": "40m",
+   "ncs": "K0JDD",
+   "start": "16:55",
+   "server": "NETLOGGER",
+   "dur": "00:45:29",
+   "subs": 1,
+   "checkins": 4,
+   "roster": [
+    {
+     "call": "K0JDD",
+     "name": "John",
+     "qth": "Woodbury, MN",
+     "grid": "EN34mv",
+     "nc": 1
+    },
+    {
+     "call": "K0SIX",
+     "name": "Vincent",
+     "qth": "Big Lake, MN",
+     "grid": "EN35dj"
+    },
+    {
+     "call": "AF1RO",
+     "name": "Andrew",
+     "qth": "Melbourne, FL",
+     "grid": "EL98pf"
+    },
+    {
+     "call": "WA0VPJ",
+     "name": "John",
+     "qth": "Plymouth, MN",
+     "grid": "EN35fa"
+    }
+   ]
+  },
+  {
+   "name": "OMISS 20m SSB Net",
+   "freq": 14000,
+   "mode": "SSB",
+   "band": "20m",
+   "ncs": "AC1NQ",
+   "start": "17:30",
+   "server": "NETLOGGER2",
+   "dur": "00:10:52",
+   "subs": 3,
+   "checkins": 2,
+   "roster": [
+    {
+     "call": "AC1NQ",
+     "name": "LONE WOLF",
+     "qth": "Lewiston, ME",
+     "grid": "FN44",
+     "nc": 1
+    }
+   ]
+  },
+  {
+   "name": "PROPAGATION GROUP ROUNDTABLE",
+   "freq": 18165,
+   "mode": "SSB",
+   "band": "17m",
+   "ncs": "W5IUA",
+   "start": "17:16",
+   "server": "NETLOGGER",
+   "dur": "00:24:04",
+   "subs": 7,
+   "checkins": 39,
+   "roster": [
+    {
+     "call": "W5IUA",
+     "name": "ROBERT",
+     "qth": "Troutville, VA",
+     "grid": "EM37",
+     "nc": 1
+    },
+    {
+     "call": "KB7FGN",
+     "name": "Paul",
+     "qth": "PAVILLION, WY",
+     "grid": "DN53qg"
+    },
+    {
+     "call": "WA5EMA",
+     "name": "Freddie",
+     "qth": "TUCUMCARI, NM",
+     "grid": "DM85dd"
+    },
+    {
+     "call": "AA1BS",
+     "name": "ROB",
+     "qth": "North Waterboro, ME",
+     "grid": "FN43pp"
+    },
+    {
+     "call": "KC0INP",
+     "name": "TOM",
+     "qth": "Shoreview, MN",
+     "grid": "EN35kb"
+    },
+    {
+     "call": "W4ADI",
+     "name": "MIKE",
+     "qth": "CHARLOTTE, NC",
+     "grid": "EM95oe"
+    },
+    {
+     "call": "NE6AA",
+     "name": "KEN",
+     "qth": "Vista, CA",
+     "grid": "DM13jd"
+    }
+   ]
+  },
+  {
+   "name": "OMISS 15m SSB Net",
+   "freq": 21395,
+   "mode": "SSB",
+   "band": "15m",
+   "ncs": "W4DWS",
+   "start": "15:46",
+   "server": "NETLOGGER2",
+   "dur": "01:54:52",
+   "subs": 42,
+   "checkins": 56,
+   "roster": [
+    {
+     "call": "W4DWS",
+     "name": "MAYOR",
+     "qth": "Cave Spring, GA",
+     "grid": "EM74",
+     "nc": 1
+    },
+    {
+     "call": "VE6APU",
+     "name": "ROBERT",
+     "qth": "ROCKY MOUNTAIN HOUSE, AB",
+     "grid": "DO22"
+    },
+    {
+     "call": "WB1CMG",
+     "name": "DAVID",
+     "qth": "MONT VERNON, NH",
+     "grid": "FN42"
+    },
+    {
+     "call": "N6WWW",
+     "name": "JASON",
+     "qth": "Gilmer, TX",
+     "grid": "EM22"
+    },
+    {
+     "call": "KI4FSZ",
+     "name": "JEFF",
+     "qth": "st.petersburg, FL",
+     "grid": "EL87"
+    },
+    {
+     "call": "N8ZVT",
+     "name": "DOUG",
+     "qth": "Harbor Springs, MI",
+     "grid": "EN75"
+    },
+    {
+     "call": "WW7GBA",
+     "name": "LOUIS",
+     "qth": "UT",
+     "grid": "DN40"
+    },
+    {
+     "call": "KR4IOR",
+     "name": "NIKKI",
+     "qth": "Westminster, SC",
+     "grid": "EM84"
+    },
+    {
+     "call": "W4DFR",
+     "name": "DAVE",
+     "qth": "Chaplin, KY",
+     "grid": "EM77"
+    },
+    {
+     "call": "KE8ZOB",
+     "name": "BOB",
+     "qth": "OWOSSO, MI",
+     "grid": "EN72"
+    },
+    {
+     "call": "N0WNC",
+     "name": "DAN",
+     "qth": "POTOSI, MO",
+     "grid": "EM47"
+    },
+    {
+     "call": "KC1DAX",
+     "name": "DAVID",
+     "qth": "Springfield, MA",
+     "grid": "FN32"
+    },
+    {
+     "call": "KF2EO",
+     "name": "MIKE",
+     "qth": "Saugerties, NY",
+     "grid": "FM32"
+    },
+    {
+     "call": "W0MCV",
+     "name": "GARY",
+     "qth": "Cadet, MO",
+     "grid": "EM47"
+    },
+    {
+     "call": "KD0IAV",
+     "name": "DONALD",
+     "qth": "Berthoud, CO",
+     "grid": "DN70"
+    },
+    {
+     "call": "WB2LZM",
+     "name": "STAN",
+     "qth": "Niskayuna, NY",
+     "grid": "FN32"
+    },
+    {
+     "call": "N6VSS",
+     "name": "VERNE",
+     "qth": "Warminster, PA",
+     "grid": "FN20"
+    },
+    {
+     "call": "KR4NVD",
+     "name": "JOSHUA",
+     "qth": "Fuquay Varina, NC",
+     "grid": "FM05"
+    },
+    {
+     "call": "KR5DX",
+     "name": "ART",
+     "qth": "Farmersville, TX",
+     "grid": "EM13"
+    },
+    {
+     "call": "VE3MD",
+     "name": "Andrew",
+     "qth": "red deer county, AB",
+     "grid": "DO32gc"
+    },
+    {
+     "call": "N5SMA",
+     "name": "STEVEN",
+     "qth": "RIPLEY, MS",
+     "grid": "EM54"
+    },
+    {
+     "call": "W5SBU",
+     "name": "CHARLES",
+     "qth": "Leesville, LA",
+     "grid": "EM31"
+    },
+    {
+     "call": "N5HDX",
+     "name": "JOE",
+     "qth": "LOG CABIN, TX",
+     "grid": "EM12"
+    },
+    {
+     "call": "KA0MGM",
+     "name": "JIM",
+     "qth": "KEYSTONE, IA",
+     "grid": "EN31"
+    },
+    {
+     "call": "AA5AH",
+     "name": "ROBERT",
+     "qth": "Richardson, TX",
+     "grid": "EM12"
+    },
+    {
+     "call": "WA7NVT",
+     "name": "TIM",
+     "qth": "Philomath, OR",
+     "grid": "CN84"
+    },
+    {
+     "call": "KG5CYU",
+     "name": "RICK",
+     "qth": "Sherwood, AR",
+     "grid": "EM34"
+    },
+    {
+     "call": "K9TXJ",
+     "name": "TOM",
+     "qth": "Ellendale, ND",
+     "grid": "EN06"
+    },
+    {
+     "call": "W1NBS",
+     "name": "HANGTIME",
+     "qth": "Crystal River, FL",
+     "grid": "EL89"
+    },
+    {
+     "call": "W9CPD",
+     "name": "MILO",
+     "qth": "Pocatello, ID",
+     "grid": "DN32"
+    },
+    {
+     "call": "KC8JT",
+     "name": "MICHAEL",
+     "qth": "TROY, OH",
+     "grid": "EM79"
+    },
+    {
+     "call": "K4VCL",
+     "name": "SUPPO",
+     "qth": "OAK HARBOR, WA",
+     "grid": "CN88"
+    },
+    {
+     "call": "N2BOC",
+     "name": "BOB",
+     "qth": "Wappingers Falls, NY",
+     "grid": "FN31"
+    },
+    {
+     "call": "W4ETA",
+     "name": "WILL",
+     "qth": "Riceville, TN",
+     "grid": "EM75"
+    },
+    {
+     "call": "KC8MM",
+     "name": "MIKE",
+     "qth": "RUDOLPH, OH",
+     "grid": "EN81"
+    },
+    {
+     "call": "VE6IVN",
+     "name": "IVAN",
+     "qth": "ST. ALBERT, AB",
+     "grid": "DO33"
+    },
+    {
+     "call": "WB0CSF",
+     "name": "CRAIG",
+     "qth": "LINCOLN, NE",
+     "grid": "EN10"
+    },
+    {
+     "call": "K7BEJ",
+     "name": "Francesco Paul",
+     "qth": "Littleton, CO",
+     "grid": "DM79ko"
+    },
+    {
+     "call": "KC3RZG",
+     "name": "GREG",
+     "qth": "Allentown, PA",
+     "grid": "FN20"
+    },
+    {
+     "call": "KD0WGB",
+     "name": "DON",
+     "qth": "WATERLOO, IA",
+     "grid": "EN42"
+    },
+    {
+     "call": "HP3EFS",
+     "name": "DOMINGO(MINGO)",
+     "qth": "CHIRIQUI, DX",
+     "grid": "FJ09"
+    },
+    {
+     "call": "N2QIL",
+     "name": "KWKENNY",
+     "qth": "Northville, NY",
+     "grid": "FN23"
+    },
+    {
+     "call": "K4VL",
+     "name": "ROBERT",
+     "qth": "WOODLAWN, TN",
+     "grid": "EM66"
+    },
+    {
+     "call": "W0KAD",
+     "name": "KEN",
+     "qth": "KANSAS CITY, MO",
+     "grid": "EM29"
+    },
+    {
+     "call": "AE1MV",
+     "name": "MARC",
+     "qth": "WEST CHAZY, NY",
+     "grid": "FN34"
+    }
+   ]
+  },
+  {
+   "name": "OMISS 10m SSB Net",
+   "freq": 28525,
+   "mode": "SSB",
+   "band": "10m",
+   "ncs": "N5GGG",
+   "start": "17:20",
+   "server": "NETLOGGER2",
+   "dur": "00:20:21",
+   "subs": 7,
+   "checkins": 2,
+   "roster": [
+    {
+     "call": "N5GGG",
+     "name": "DAVE",
+     "qth": "NORTH LITTLE ROCK, AR",
+     "grid": "EM34",
+     "nc": 1
+    }
+   ]
+  },
+  {
+   "name": "DelVal OMIK-W3DVO",
+   "freq": 145410,
+   "mode": "FM",
+   "band": "2m",
+   "ncs": "WB3EHB",
+   "start": "15:47",
+   "server": "NETLOGGER",
+   "dur": "01:53:01",
+   "subs": 11,
+   "checkins": 34,
+   "roster": [
+    {
+     "call": "W3UP",
+     "name": "Richard",
+     "qth": "Wayne, PA"
+    },
+    {
+     "call": "AC3GD",
+     "name": "Norman",
+     "qth": "Mc Elhattan, PA"
+    },
+    {
+     "call": "KC3PTC",
+     "name": "Timothy",
+     "qth": "Havertown, PA"
+    },
+    {
+     "call": "N9ICV",
+     "name": "Christopher",
+     "qth": "Austin, IN"
+    },
+    {
+     "call": "N8BLK",
+     "name": "Arthur",
+     "qth": "PHILADELPHIA, PA"
+    },
+    {
+     "call": "WA3ADI",
+     "name": "Vincent",
+     "qth": "HAVERTOWN, PA"
+    },
+    {
+     "call": "N3SAM",
+     "name": "Sam",
+     "qth": "Medford, NJ"
+    },
+    {
+     "call": "KB3IV",
+     "name": "Edward",
+     "qth": "Cherry Hill, NJ"
+    },
+    {
+     "call": "W2CJI",
+     "name": "Robert",
+     "qth": "Haddon Township, NJ"
+    },
+    {
+     "call": "NW3T",
+     "name": "Jerome",
+     "qth": "Philadelphia, PA"
+    },
+    {
+     "call": "WB3AIS",
+     "name": "Herlin",
+     "qth": "PHILADELPHIA, PA"
+    },
+    {
+     "call": "N9KIW",
+     "name": "John",
+     "qth": "Upper Darby, PA"
+    },
+    {
+     "call": "N3CGT",
+     "name": "Shawn",
+     "qth": "Blue Bell, PA"
+    },
+    {
+     "call": "N3QBZ",
+     "name": "Brian",
+     "qth": "Perkasie, PA"
+    },
+    {
+     "call": "N3HBT",
+     "name": "George",
+     "qth": "WARMINSTER, PA"
+    },
+    {
+     "call": "KD3BJK",
+     "name": "Larry",
+     "qth": "Glenside, PA"
+    },
+    {
+     "call": "K3FZT",
+     "name": "Steven",
+     "qth": "Philadelphia, PA"
+    },
+    {
+     "call": "KD9ZGZ",
+     "name": "Joel",
+     "qth": "OSCEOLA, WI"
+    },
+    {
+     "call": "KE2JBN",
+     "name": "Luis",
+     "qth": "Westampton, NJ"
+    },
+    {
+     "call": "W2AJV",
+     "name": "Anthony",
+     "qth": "Atco, NJ"
+    },
+    {
+     "call": "KD3EDA",
+     "name": "Eric",
+     "qth": "Upper Darby, PA"
+    },
+    {
+     "call": "KD5FMU",
+     "name": "Freddie",
+     "qth": "HENRYETTA, OK"
+    },
+    {
+     "call": "W2GLD",
+     "name": "Gerald",
+     "qth": "Pinckney, MI"
+    },
+    {
+     "call": "KC3JUL",
+     "name": "Robert",
+     "qth": "Lewisburg, PA"
+    },
+    {
+     "call": "N3ADK",
+     "name": "Everette",
+     "qth": "Philadelphia, PA"
+    },
+    {
+     "call": "N3ZT",
+     "name": "Marlo",
+     "qth": "PHILADELPHIA, PA"
+    },
+    {
+     "call": "N3FUY",
+     "name": "Paul",
+     "qth": "FEASTERVILLE, PA"
+    },
+    {
+     "call": "N3JQD",
+     "name": "Robert",
+     "qth": "Langhorne, PA"
+    },
+    {
+     "call": "KA3RKX",
+     "name": "Henry",
+     "qth": "PHILADELPHIA, PA"
+    },
+    {
+     "call": "KZ3AA",
+     "name": "Gregory",
+     "qth": "PHILADELPHIA, PA"
+    },
+    {
+     "call": "K3RBZ",
+     "name": "Russ",
+     "qth": "Philadelphia, PA"
+    },
+    {
+     "call": "N3RJV",
+     "name": "Michael",
+     "qth": "Philadelphia, PA"
+    },
+    {
+     "call": "KS3X",
+     "name": "Enoch",
+     "qth": "PHILADELPHIA, PA"
+    },
+    {
+     "call": "N3TPM",
+     "name": "Craig",
+     "qth": "NORTH WALES, PA"
+    }
+   ]
+  },
+  {
+   "name": "alaska morning net",
+   "freq": 422900,
+   "mode": "SSB",
+   "band": "2mm",
+   "ncs": "N6MOT",
+   "start": "16:37",
+   "server": "NETLOGGER",
+   "dur": "01:03:39",
+   "subs": 3,
+   "checkins": 3,
+   "roster": [
+    {
+     "call": "N6MOT",
+     "name": "Alfonso",
+     "qth": "Monterey, CA",
+     "nc": 1
+    },
+    {
+     "call": "KJ5IUZ",
+     "name": "Scott",
+     "qth": "Santa Fe, TX"
+    },
+    {
+     "call": "KK7HLD",
+     "name": "David",
+     "qth": "Portland, OR"
+    }
+   ]
+  }
+ ]
+}
