@@ -1,0 +1,810 @@
+{
+ "ts": 1797711529469,
+ "nets": [
+  {
+   "name": "Just Another Net",
+   "freq": 7204,
+   "mode": "SSB",
+   "band": "40m",
+   "ncs": "WB6DXR",
+   "start": "19:08",
+   "server": "NETLOGGER",
+   "dur": "01:10:05",
+   "subs": 10,
+   "checkins": 41,
+   "roster": [
+    {
+     "call": "N6GE"
+    },
+    {
+     "call": "KA7WRU",
+     "name": "Ivy",
+     "qth": "Grants Pass, OR",
+     "grid": "CN82gk"
+    },
+    {
+     "call": "K6KWI",
+     "name": "Neil",
+     "qth": "Santa Ana, CA",
+     "grid": "DM13cu"
+    },
+    {
+     "call": "N6DUK",
+     "name": "Clarence",
+     "qth": "Corning, CA",
+     "grid": "CN80ue"
+    },
+    {
+     "call": "W7XLR",
+     "name": "Robert",
+     "qth": "Las Vegas, NV",
+     "grid": "DM26ke"
+    },
+    {
+     "call": "N6BEJ",
+     "name": "Douglas",
+     "qth": "Valley Center, CA",
+     "grid": "DM13mg"
+    },
+    {
+     "call": "N0TIE",
+     "name": "Tiece",
+     "qth": "Hawthorne, NV",
+     "grid": "DM08qm"
+    },
+    {
+     "call": "N6GEV",
+     "name": "Kurt",
+     "qth": "Louisville, KY",
+     "grid": "CM97as"
+    },
+    {
+     "call": "KG6DVE",
+     "name": "John",
+     "qth": "Brookings, OR",
+     "grid": "CN72tk"
+    },
+    {
+     "call": "W6GZG",
+     "name": "Richard",
+     "qth": "Fernley, NV",
+     "grid": "CM87xp"
+    },
+    {
+     "call": "KO6CZQ",
+     "name": "Tom",
+     "qth": "VACAVILLE, CA",
+     "grid": "CM98ah"
+    },
+    {
+     "call": "KB7USA",
+     "name": "Donald",
+     "qth": "KINGMAN, AZ",
+     "grid": "DM25xe"
+    },
+    {
+     "call": "N6GEV",
+     "name": "Kurt",
+     "qth": "Louisville, KY",
+     "grid": "CM97as"
+    },
+    {
+     "call": "K6AAI",
+     "name": "Alan",
+     "qth": "FAIR OAKS, CA",
+     "grid": "CM98ip"
+    },
+    {
+     "call": "N6DTR",
+     "name": "Dana",
+     "qth": "Roseville, CA",
+     "grid": "CM98ir"
+    },
+    {
+     "call": "KO6JWD",
+     "name": "Eric",
+     "qth": "Onyx, CA",
+     "grid": "DM05vq"
+    },
+    {
+     "call": "WB7VUF",
+     "name": "Lyle",
+     "qth": "Phoenix, Oregon, OR",
+     "grid": "CN82og"
+    },
+    {
+     "call": "KB6C",
+     "name": "Dennis",
+     "qth": "DM04kr, up in the mountains, CA",
+     "grid": "DM04re"
+    },
+    {
+     "call": "KO6GS",
+     "name": "Darrell",
+     "qth": "Oreville (Hills Near), TX",
+     "grid": "DM09jo"
+    },
+    {
+     "call": "N6WMH",
+     "name": "William",
+     "qth": "Verdi (near Reno), NV",
+     "grid": "DM09am"
+    },
+    {
+     "call": "K6RBN",
+     "name": "William",
+     "qth": "San Anselmo, CA",
+     "grid": "CM87rx"
+    },
+    {
+     "call": "WA6FTU",
+     "name": "Mark",
+     "qth": "LA CANADA FLINTRIDGE, CA",
+     "grid": "DM04ta"
+    },
+    {
+     "call": "WA6R",
+     "name": "Oren",
+     "qth": "Yuba City, CA",
+     "grid": "CM99ed"
+    },
+    {
+     "call": "KK7VEF",
+     "name": "James",
+     "qth": "Scio, OR",
+     "grid": "CN84os"
+    },
+    {
+     "call": "KE7WXY",
+     "name": "Philip",
+     "qth": "Mesquite, NV",
+     "grid": "DN31xc"
+    },
+    {
+     "call": "KE6WPG",
+     "name": "Edward",
+     "qth": "Twain Harte, CA",
+     "grid": "CM98vb"
+    },
+    {
+     "call": "KN6DAM",
+     "name": "William",
+     "qth": "Pine Grove, CA",
+     "grid": "CM98qj"
+    },
+    {
+     "call": "K6BRR",
+     "name": "Dana",
+     "qth": "Packwood (near Mt Rainier), WA",
+     "grid": "CN96do"
+    },
+    {
+     "call": "K6WWL",
+     "name": "Philmore",
+     "qth": "BROWNS VALLEY (Beal AFB), CA",
+     "grid": "CM99hg"
+    },
+    {
+     "call": "WB6JAO",
+     "name": "William",
+     "qth": "Santa Rosa, CA",
+     "grid": "CM88qj"
+    },
+    {
+     "call": "W7MJL",
+     "name": "Michael",
+     "qth": "Cocolalla, ID",
+     "grid": "DN18qc"
+    },
+    {
+     "call": "KN6GSG",
+     "name": "Barry",
+     "qth": "Moss Beach/Anacordes, WA, CA",
+     "grid": "CM87rm"
+    },
+    {
+     "call": "KG7GM",
+     "name": "John",
+     "qth": "Sparks, NV",
+     "grid": "DM09dn"
+    },
+    {
+     "call": "KO6MX",
+     "name": "Kevin",
+     "qth": "Rio Vista, CA",
+     "grid": "CM98de"
+    },
+    {
+     "call": "K6RTN",
+     "name": "Richard",
+     "qth": "Auburn, CA",
+     "grid": "CM98lw"
+    },
+    {
+     "call": "K1KOY",
+     "name": "George",
+     "qth": "Meridian, ID",
+     "grid": "DN13sp"
+    },
+    {
+     "call": "K6QLU",
+     "name": "Matthew a",
+     "qth": "&quot;Tee-hach-a-pee&quot;, CA",
+     "grid": "DM05qb"
+    },
+    {
+     "call": "KS6N",
+     "name": "Kevin",
+     "qth": "Altadena, CA",
+     "grid": "DM04we"
+    },
+    {
+     "call": "N7BFO",
+     "name": "Charles",
+     "qth": "Ojai, CA",
+     "grid": "DM04ik"
+    },
+    {
+     "call": "W6DNN",
+     "name": "Ricky",
+     "qth": "SONORA, CA",
+     "grid": "CM97ux"
+    },
+    {
+     "call": "KD7QDL",
+     "name": "Joseph",
+     "qth": "RENO, NV",
+     "grid": "DM09cj"
+    }
+   ]
+  },
+  {
+   "name": "North Texas NVIS Net",
+   "freq": 7255,
+   "mode": "SSB",
+   "band": "40m",
+   "ncs": "KG5SQJ",
+   "start": "19:48",
+   "server": "NETLOGGER",
+   "dur": "00:29:55",
+   "subs": 2
+  },
+  {
+   "name": "Motorola Blue Bat Net",
+   "freq": 7258,
+   "mode": "SSB",
+   "band": "40m",
+   "ncs": "N9LAZ",
+   "start": "20:09",
+   "server": "NETLOGGER",
+   "dur": "00:09:35",
+   "subs": 1,
+   "checkins": 2,
+   "roster": [
+    {
+     "call": "N9LAZ",
+     "name": "Mikel",
+     "qth": "Saint Joseph, MI",
+     "grid": "EN62sb",
+     "nc": 1
+    },
+    {
+     "call": "VE3QAM",
+     "name": "Mark",
+     "qth": "WATERLOO, ON",
+     "grid": "EN93rl"
+    }
+   ]
+  },
+  {
+   "name": "OMISS 20m SSB Net",
+   "freq": 14290,
+   "mode": "SSB",
+   "band": "20m",
+   "ncs": "AC1NQ",
+   "start": "17:30",
+   "server": "NETLOGGER2",
+   "dur": "02:48:32",
+   "subs": 43,
+   "checkins": 81,
+   "roster": [
+    {
+     "call": "AC1NQ",
+     "name": "LONE WOLF",
+     "qth": "Lewiston, ME",
+     "grid": "FN44",
+     "nc": 1
+    },
+    {
+     "call": "K9UDS",
+     "name": "TONY",
+     "qth": "Sussex, WI",
+     "grid": "EN53"
+    },
+    {
+     "call": "KQ4NXR",
+     "name": "Richard",
+     "qth": "HUNTERSVILLE, NC",
+     "grid": "EM95nk"
+    },
+    {
+     "call": "KF8HCA",
+     "name": "James",
+     "qth": "Charlevoix, MI",
+     "grid": "EN75ji"
+    },
+    {
+     "call": "KR4ATI",
+     "name": "DAVE",
+     "qth": "Gastonia, NC",
+     "grid": "EM95"
+    },
+    {
+     "call": "N5SMA",
+     "name": "STEVEN",
+     "qth": "RIPLEY, MS",
+     "grid": "EM54"
+    },
+    {
+     "call": "N2QIL",
+     "name": "KWKENNY",
+     "qth": "Northville, NY",
+     "grid": "FN23"
+    },
+    {
+     "call": "KE8ZOB",
+     "name": "BOB",
+     "qth": "OWOSSO, MI",
+     "grid": "EN72"
+    },
+    {
+     "call": "VE6IVN",
+     "name": "IVAN",
+     "qth": "ST. ALBERT, AB",
+     "grid": "DO33"
+    },
+    {
+     "call": "N5HDX",
+     "name": "JOE",
+     "qth": "LOG CABIN, TX",
+     "grid": "EM12"
+    },
+    {
+     "call": "WB1CMG",
+     "name": "DAVID",
+     "qth": "MONT VERNON, NH",
+     "grid": "FN42"
+    },
+    {
+     "call": "KC8MM",
+     "name": "MIKE",
+     "qth": "RUDOLPH, OH",
+     "grid": "EN81"
+    },
+    {
+     "call": "W5DOC",
+     "name": "DOCK",
+     "qth": "SEGUIN, TX",
+     "grid": "EL09"
+    },
+    {
+     "call": "KG4YNI",
+     "name": "ERNIE",
+     "qth": "Lakeland, FL",
+     "grid": "EL88"
+    },
+    {
+     "call": "KL7WG",
+     "name": "BILL",
+     "qth": "Big Lake, AK",
+     "grid": "DM33"
+    },
+    {
+     "call": "WH6S",
+     "name": "RICHARD",
+     "qth": "KEKAHA, HI",
+     "grid": "BL01"
+    },
+    {
+     "call": "W2EUA",
+     "name": "PAULIE",
+     "qth": "Palm City, FL",
+     "grid": "EL97"
+    },
+    {
+     "call": "KR4IUR",
+     "name": "CALE",
+     "qth": "Myrtle Beach, SC",
+     "grid": "FM03"
+    },
+    {
+     "call": "K4LO",
+     "name": "PHIL",
+     "qth": "PACE, FL",
+     "grid": "EM60"
+    },
+    {
+     "call": "N7HQY",
+     "name": "TERRY",
+     "qth": "Mesa, AZ",
+     "grid": "DM43"
+    },
+    {
+     "call": "NC4KG",
+     "name": "GLENN",
+     "qth": "Raleigh, NC",
+     "grid": "FM05"
+    },
+    {
+     "call": "WE2FAT",
+     "name": "BIG JIM",
+     "qth": "Hyde Park, NY",
+     "grid": "FN31"
+    },
+    {
+     "call": "KR4EBY",
+     "name": "PETE",
+     "qth": "Reevesville, SC",
+     "grid": "EM93"
+    },
+    {
+     "call": "W2CSI",
+     "name": "CHUCK",
+     "qth": "MARSHALL, NC",
+     "grid": "EM85"
+    },
+    {
+     "call": "KD0WGB",
+     "name": "DON",
+     "qth": "WATERLOO, IA",
+     "grid": "EN42"
+    },
+    {
+     "call": "K3KA",
+     "name": "LARRY",
+     "qth": "Lithia, FL",
+     "grid": "EL87"
+    },
+    {
+     "call": "N9AEM",
+     "name": "Andrew",
+     "qth": "Zionsville, IN",
+     "grid": "EM69vx"
+    },
+    {
+     "call": "N3CHN",
+     "name": "CHARLIE",
+     "qth": "Woodbine, MD",
+     "grid": "FM19"
+    },
+    {
+     "call": "KE2IFC",
+     "name": "STEVE",
+     "qth": "Medford, NY",
+     "grid": "FN30"
+    },
+    {
+     "call": "KC3VQP",
+     "name": "CAROLYN",
+     "qth": "BUTLER, PA",
+     "grid": "EN90"
+    },
+    {
+     "call": "W9CPD",
+     "name": "MILO",
+     "qth": "Pocatello, ID",
+     "grid": "DN32"
+    },
+    {
+     "call": "W0KAD",
+     "name": "KEN",
+     "qth": "KANSAS CITY, MO",
+     "grid": "EM29"
+    },
+    {
+     "call": "WB8CAC",
+     "name": "BOB",
+     "qth": "LINVILLE, NC",
+     "grid": "EM96"
+    },
+    {
+     "call": "KB0VHA",
+     "name": "KEVIN",
+     "qth": "ELIZABETH, CO",
+     "grid": "DM79"
+    },
+    {
+     "call": "N3RBD",
+     "name": "Richard",
+     "qth": "West Chester, PA",
+     "grid": "FM29dx"
+    },
+    {
+     "call": "KJ7TBR",
+     "name": "John",
+     "qth": "SALT LAKE CTY, UT",
+     "grid": "DN40cq"
+    },
+    {
+     "call": "KG7VWY",
+     "name": "ROBERT",
+     "qth": "KAMAS, UT",
+     "grid": "DN40"
+    },
+    {
+     "call": "KI7FGZ",
+     "name": "Frederick",
+     "qth": "Ashland, OH",
+     "grid": "EN80uu"
+    },
+    {
+     "call": "NN2E",
+     "name": "ED",
+     "qth": "BENTON, KY",
+     "grid": "EM56"
+    },
+    {
+     "call": "K5NBA",
+     "name": "CHARLES",
+     "qth": "Broken Arrow, OK",
+     "grid": "EM26"
+    },
+    {
+     "call": "K0CFN",
+     "name": "JOE",
+     "qth": "Wamego, KS",
+     "grid": "EM19"
+    },
+    {
+     "call": "W4VIO",
+     "name": "Cary",
+     "qth": "San Antonio, FL",
+     "grid": "EL88ui"
+    },
+    {
+     "call": "AA5AH",
+     "name": "ROBERT",
+     "qth": "Richardson, TX",
+     "grid": "EM12"
+    },
+    {
+     "call": "KD2DKB",
+     "name": "Mitchell",
+     "qth": "ROCHESTER, NY",
+     "grid": "FN13fd"
+    },
+    {
+     "call": "W7ISZ",
+     "name": "John",
+     "qth": "Kingman, AZ",
+     "grid": "DM25xf"
+    },
+    {
+     "call": "KB9LLV",
+     "name": "KEVIN",
+     "qth": "KENOSHA, WI",
+     "grid": "EN52"
+    },
+    {
+     "call": "K9TXJ",
+     "name": "TOM",
+     "qth": "Ellendale, ND",
+     "grid": "EN06"
+    },
+    {
+     "call": "K4ITH",
+     "name": "KEITH",
+     "qth": "Mc Kenzie, TN",
+     "grid": "EM56"
+    },
+    {
+     "call": "KC2LXD",
+     "name": "RODNEY",
+     "qth": "HOPKINS, SC",
+     "grid": "EM93"
+    },
+    {
+     "call": "WD5CSK",
+     "name": "RON",
+     "qth": "Edmond, OK",
+     "grid": "EM15"
+    },
+    {
+     "call": "KE5GY",
+     "name": "JERRY",
+     "qth": "Mt. Juliet, TN",
+     "grid": "EM66"
+    },
+    {
+     "call": "NO6EL",
+     "name": "NOEL",
+     "qth": "LANCASTER, CA",
+     "grid": "DM14"
+    },
+    {
+     "call": "W7DKE",
+     "name": "DAVE",
+     "qth": "Show Low, AZ",
+     "grid": "DM44"
+    },
+    {
+     "call": "AB0GT",
+     "name": "JOHN",
+     "qth": "OH",
+     "grid": "EN81"
+    },
+    {
+     "call": "WW6JAY",
+     "name": "JAY",
+     "qth": "Los Angeles, CA",
+     "grid": "DM04"
+    },
+    {
+     "call": "KL1Y",
+     "name": "ROD",
+     "qth": "El Paso, TX",
+     "grid": "DM61"
+    },
+    {
+     "call": "K4VCL",
+     "name": "SUPPO",
+     "qth": "OAK HARBOR, WA",
+     "grid": "CN88"
+    },
+    {
+     "call": "KR5DX",
+     "name": "ART",
+     "qth": "Farmersville, TX",
+     "grid": "EM13"
+    },
+    {
+     "call": "KC1QIA",
+     "name": "BRIAN",
+     "qth": "Harwinton, CT",
+     "grid": "FN31"
+    },
+    {
+     "call": "KM4WIP",
+     "name": "STEVEN",
+     "qth": "Roanoke, VA",
+     "grid": "FM07"
+    },
+    {
+     "call": "W4ACT",
+     "name": "Richard",
+     "qth": "Palm Coast, FL",
+     "grid": "EL99jp"
+    },
+    {
+     "call": "KC9JQN",
+     "name": "Roy",
+     "qth": "Gary, IN",
+     "grid": "EN61ho"
+    },
+    {
+     "call": "N7HRI",
+     "name": "JOHN",
+     "qth": "BUFFALO, WY",
+     "grid": "DN64"
+    },
+    {
+     "call": "N9PKL",
+     "name": "JAMES",
+     "qth": "Marion, IN",
+     "grid": "EN70"
+    },
+    {
+     "call": "N2MLB",
+     "name": "JON",
+     "qth": "Athol Springs, NY",
+     "grid": "FN02"
+    },
+    {
+     "call": "W5EH",
+     "name": "DAVID E BLANCHARD",
+     "qth": "Corpus Christi, TX",
+     "grid": "EL17"
+    },
+    {
+     "call": "KF8GTV",
+     "name": "Kevin",
+     "qth": "Dunbar, WV",
+     "grid": "EM98di"
+    },
+    {
+     "call": "KR4RJG",
+     "name": "Darek",
+     "qth": "Waynesville, NC",
+     "grid": "EM85mm"
+    },
+    {
+     "call": "KF0MLE",
+     "name": "MATT",
+     "qth": "Mentor, MN",
+     "grid": "EN17"
+    },
+    {
+     "call": "W4ETA",
+     "name": "WILL",
+     "qth": "Riceville, TN",
+     "grid": "EM75"
+    },
+    {
+     "call": "KF0LZO",
+     "name": "DAN",
+     "qth": "Tripp, SD",
+     "grid": "EN13"
+    },
+    {
+     "call": "KA0RTM",
+     "name": "MIKE",
+     "qth": "Rochester, MN",
+     "grid": "EN34"
+    },
+    {
+     "call": "KR4LYD",
+     "name": "SCOTT",
+     "qth": "Murfreesboro, TN",
+     "grid": "EM65"
+    },
+    {
+     "call": "N1OSI",
+     "name": "STEVE",
+     "qth": "Smithfield, RI",
+     "grid": "FN41"
+    }
+   ]
+  },
+  {
+   "name": "OMISS 12m SSB Net",
+   "freq": 24980,
+   "mode": "SSB",
+   "band": "12m",
+   "ncs": "WB1CMG",
+   "start": "19:48",
+   "server": "NETLOGGER2",
+   "dur": "00:30:16",
+   "subs": 12,
+   "checkins": 9,
+   "roster": [
+    {
+     "call": "WB1CMG",
+     "name": "DAVID",
+     "qth": "MONT VERNON, NH",
+     "grid": "FN42",
+     "nc": 1
+    },
+    {
+     "call": "KU1V",
+     "name": "MIKE",
+     "qth": "Nashua, NH",
+     "grid": "FN42"
+    },
+    {
+     "call": "KD0IAV",
+     "name": "DONALD",
+     "qth": "Berthoud, CO",
+     "grid": "DN70"
+    },
+    {
+     "call": "KK6TBN",
+     "name": "KENT",
+     "qth": "Sacramento, CA",
+     "grid": "CM98"
+    },
+    {
+     "call": "W4DFR",
+     "name": "DAVE",
+     "qth": "Chaplin, KY",
+     "grid": "EM77"
+    },
+    {
+     "call": "N5SMA",
+     "name": "STEVEN",
+     "qth": "RIPLEY, MS",
+     "grid": "EM54"
+    }
+   ]
+  }
+ ]
+}
